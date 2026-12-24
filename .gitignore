@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw media & temporary exports (never commit copyrighted media or transcripts)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+raw_exports/
+transcripts/
+videos_titles_and_captions.txt
+
+# Secrets & auth
+.env
+.env.*
+*.pem
+*.key
+cookies.txt
+*credentials*.json
+*token*
+
+# Backups & OS noise
+*.bak
+*.backup*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Installer backups
+.skill-backups/
