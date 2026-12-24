@@ -1,0 +1,68 @@
+# Context-sensitive editorial rules and warning patterns
+# These are editorial warning patterns — NOT unconditional banned words.
+# Allow them when genuinely appropriate, literal, or requested by brand guidelines.
+
+voice_defaults:
+  - professional
+  - natural
+  - engaging
+  - clear
+  - specific
+  - factually_accurate
+  - audience_focused
+  - non_repetitive
+  - easy_to_understand
+  - industry_appropriate
+
+warning_patterns:
+  phrases:
+    - "in today's fast-paced world"
+    - "in the ever-evolving landscape"
+    - "unlock the power of"
+    - "dive into"
+    - "delve into"
+    - "game-changer"
+    - "revolutionize"
+    - "revolutionise"
+    - "seamlessly"
+    - "it is important to note"
+    - "in conclusion"
+    - "comprehensive solution"
+    - "cutting-edge technology"
+    - "tap into"
+    - "harness the power"
+    - "navigate the complexities"
+    - "at the end of the day"
+    - "look no further"
+    - "ever-changing landscape"
+    - "testament to"
+  thresholds:
+    max_warning_hits_before_revision: 2
+    max_same_ngram_repeat: 4
+    ngram_size: 4
+    max_em_dash_per_300_words: 3
+    max_sentences_per_paragraph: 5
+    max_words_per_paragraph: 130
+
+structural_guardrails:
+  avoid_mechanical_sentence_patterns: true
+  avoid_unnecessary_em_dashes: true
+  avoid_repetitive_headings: true
+  avoid_forced_rhetorical_questions: true
+  avoid_excessive_bullet_points: true
+  avoid_redundant_what_is_intro_when_intent_not_definitional: true
+  avoid_literal_near_me_stuffing: true
+  never_sacrifice_grammar_for_human_feel: true
+  never_sacrifice_accuracy_for_tone: true
+  never_optimize_for_ai_detection_evasion: true
+
+placeholder_patterns:
+  - "\\[INSERT[^\\]]*\\]"
+  - "\\[TBD\\]"
+  - "\\[TODO\\]"
+  - "\\[YOUR [^\\]]+\\]"
+  - "\\[CLIENT NAME\\]"
+  - "\\[COMPANY NAME\\]"
+  - "lorem ipsum"
+  - "\\bXXX\\b"
+  - "\\{\\{[^}]+\\}\\}"

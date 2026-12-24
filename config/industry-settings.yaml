@@ -1,0 +1,97 @@
+# Extensible registry of specialized industry profiles
+
+profiles:
+  healthcare_hospitals:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/healthcare-hospitals.md"
+    ymyl: true
+    strict_fact_check: true
+    forbid_guaranteed_outcomes: true
+    requires_qualified_review_note: true
+    sub_sectors:
+      - hospital_websites
+      - doctor_profiles
+      - treatment_pages
+      - medical_blogs
+      - ivf_fertility
+      - dermatology
+      - local_healthcare_seo
+      - patient_education
+
+  market_research:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/market-research.md"
+    ymyl: false
+    strict_fact_check: true
+    preserve_exact_metrics: true
+    linkedin_pr_title_template: "[Market Name] Forecast to Reach USD [Market Value] by [Forecast Year]"
+    sub_sectors:
+      - market_report_descriptions
+      - market_forecast_summaries
+      - industry_analysis
+      - market_research_press_releases
+      - linkedin_announcements
+
+  technology_it:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/technology-it.md"
+    ymyl: false
+    strict_fact_check: true
+    sub_sectors:
+      - software_development
+      - saas_products
+      - web_development
+      - mobile_applications
+      - artificial_intelligence
+      - cybersecurity
+      - api_integration
+      - digital_marketing_services
+
+  finance_fintech:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/finance-fintech.md"
+    ymyl: true
+    strict_fact_check: true
+    verify_regulatory_sources: true
+    forbid_unlicensed_advice: true
+    sub_sectors:
+      - financial_services
+      - digital_payments
+      - remittance
+      - banking
+      - financial_technology
+
+  pharma_chemicals_manufacturing:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/pharma-chemicals-manufacturing.md"
+    ymyl: "conditional"
+    strict_fact_check: true
+    sub_sectors:
+      - pharmaceuticals
+      - chemicals
+      - manufacturing
+      - aec_cad_bim
+
+  ecommerce_retail:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/ecommerce-retail.md"
+    ymyl: false
+    strict_fact_check: true
+    sub_sectors:
+      - product_descriptions
+      - category_pages
+      - b2c_products
+
+  local_business_services:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/local-business-services.md"
+    ymyl: false
+    strict_fact_check: true
+    gbp_first_for_hyperlocal: true
+    sub_sectors:
+      - local_businesses
+      - salons_and_clinics
+      - home_services
+      - b2b_local_services
+
+  education_real_estate_b2b:
+    file: "skills/advanced-seo-writer/assets/industry-profiles/education-real-estate-b2b.md"
+    ymyl: "conditional"
+    strict_fact_check: true
+    sub_sectors:
+      - education
+      - real_estate
+      - b2b_services

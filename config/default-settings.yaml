@@ -1,0 +1,49 @@
+# Default configuration for advanced-seo-writer
+skill:
+  name: advanced-seo-writer
+  version: "1.0.0"
+  spec: "https://agentskills.io/"
+
+language:
+  default_variant: "en-IN"
+  supported_variants:
+    - "en-IN"
+    - "en-GB"
+    - "en-US"
+  tone_default: "professional, natural, clear, audience-focused, specific"
+
+metadata_guidelines:
+  # Advisory practical guidelines — NOT official Google ranking requirements
+  seo_title_min_chars: 50
+  seo_title_max_chars: 60
+  meta_description_min_chars: 140
+  meta_description_max_chars: 160
+  enforce_strict_hard_limit: false
+
+faq_preferences:
+  default_count_min: 5
+  default_count_max: 7
+  include_mode: "when_requested_or_genuinely_useful"
+  avoid_repetitive_filler_faqs: true
+
+preservation_rules:
+  preserve_exact_business_names: true
+  preserve_exact_locations: true
+  preserve_supplied_statistics: true
+  forbid_dummy_placeholders: true
+  forbid_fabricated_claims: true
+  respect_brand_replacement_rules: true
+  strict_format_only_when_requested: true
+
+special_formats:
+  market_research_linkedin_pr_title: "[Market Name] Forecast to Reach USD [Market Value] by [Forecast Year]"
+  market_research_linkedin_pr_append_drivers: false
+  metadata_only_output:
+    return_only_title_and_description: true
+    suppress_process_notes: true
+
+output_delivery:
+  suppress_unrequested_seo_reports: true
+  suppress_unrequested_workflow_commentary: true
+  disclose_missing_live_search: true
+  disclose_unverified_claims: true

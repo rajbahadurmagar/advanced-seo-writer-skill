@@ -1,0 +1,23 @@
+# Template: Instagram Carousel
+
+- **Purpose:** Break a practical SEO, writing, or industry concept into digestible, swipeable visual slides that readers save and share.
+- **Required Inputs:** Single clear topic, target reader, slide count (typically 6–10 slides), core takeaway, CTA.
+- **Optional Inputs:** Before/after example, visual layout cues (highlight word, contrast callout), companion caption.
+- **Research Requirements:** Ensure every slide fact is accurate and concise — no misleading shortcuts.
+- **Recommended Structure (flexible):**
+  - **Slide 1 (Cover):** Bold promise, myth, or problem (max ~8–12 words) + clean visual cue
+  - **Slide 2 (Context / Hook):** Why this matters in 1–2 crisp sentences
+  - **Slides 3–7 (Core Steps / Mistakes):** One clear idea per slide (headline + 1–2 short lines or quick visual comparison)
+  - **Slide 8 (Example / Proof):** Concrete before-vs-after or checklist
+  - **Slide 9 (Summary):** Scannable recap for saves
+  - **Slide 10 (CTA):** Clear single action (save, follow, or DM/comment)
+- **SEO Considerations:** Pair with keyword-clear caption and concise alt text descriptions per slide if publishing natively.
+- **Editorial Requirements:** High whitespace, ~20–35 words per content slide max, scannable hierarchy, zero text walls.
+- **Original Example Slide Sequence:**
+  - S1: *3 Fixes When Pages Are "Crawled – Not Indexed"*
+  - S2: *Google saw your page — and skipped it.*
+  - S3: *Fix 1: Add Information Gain*
+  - S4: *Fix 2: Close Thin Depth Gaps*
+  - S5: *Fix 3: Match Real Search Intent*
+  - S6: *Quick Self-Audit Checklist*
+  - S7: *Save for your next GSC audit*

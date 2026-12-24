@@ -1,0 +1,71 @@
+# Internal 100-point editorial quality rubric
+# Note: This is an internal editorial score, NOT an official Google score or ranking predictor.
+
+scoring:
+  max_score: 100
+  target_score: 90
+  auto_revise_below_target: true
+  categories:
+    search_intent_satisfaction:
+      max_points: 15
+      type: editorial
+    factual_accuracy_and_source_credibility:
+      max_points: 15
+      type: hybrid
+    content_usefulness_and_completeness:
+      max_points: 15
+      type: editorial
+    on_page_seo:
+      max_points: 10
+      type: hybrid
+    natural_writing_and_readability:
+      max_points: 10
+      type: hybrid
+    originality_and_unique_value:
+      max_points: 10
+      type: editorial
+    content_structure:
+      max_points: 5
+      type: deterministic
+    eeat_considerations:
+      max_points: 5
+      type: editorial
+    audience_and_brand_alignment:
+      max_points: 5
+      type: editorial
+    conversion_relevance:
+      max_points: 5
+      type: editorial
+    metadata_and_technical_recommendations:
+      max_points: 5
+      type: deterministic
+
+blocking_gates:
+  - id: factual_errors
+    description: "Verified factual error or altered supplied statistic/date/quote"
+    blocks_approval: true
+  - id: fabricated_sources
+    description: "Fabricated citation, case study, testimonial, credential, or first-hand experience"
+    blocks_approval: true
+  - id: unsupported_medical_claims
+    description: "Unsupported medical guarantee or misleading YMYL claim"
+    blocks_approval: true
+  - id: explicit_instruction_violation
+    description: "Violation of explicit user format, brand replacement, or strict output constraint"
+    blocks_approval: true
+  - id: unresolved_placeholders
+    description: "Dummy placeholder text left in final deliverable"
+    blocks_approval: true
+
+readability_targets:
+  general_web_flesch_min: 50
+  general_web_flesch_max: 80
+  technical_b2b_flesch_min: 30
+  avg_sentence_words_min: 10
+  avg_sentence_words_max: 24
+  min_sentence_length_stddev: 3.5
+
+keyword_checks:
+  # Practical editorial guardrails against stuffing, NOT Google density rules
+  exact_match_density_warn_pct: 2.5
+  near_me_literal_warn_count: 1
