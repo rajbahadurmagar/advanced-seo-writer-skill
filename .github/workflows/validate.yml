@@ -1,0 +1,20 @@
+name: Validate Skill & Research DB
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate Agent Skill structure and research provenance
+        run: python skills/advanced-seo-writer/scripts/validate_skill.py --skill-dir skills/advanced-seo-writer --repo-root .
+      - name: Check Python syntax across scripts and tests
+        run: python -m py_compile skills/advanced-seo-writer/scripts/*.py tests/*.py
