@@ -145,7 +145,19 @@ advanced-seo-writer-skill/
 
 ## Installation
 
-### Windows (PowerShell)
+### Option 1: GitHub Packages (npm)
+Add a GitHub Personal Access Token (`read:packages`) to your `~/.npmrc`:
+```ini
+@rajbahadurmagar:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
+```
+Then install and deploy across your agents:
+```bash
+npm install -g @rajbahadurmagar/advanced-seo-writer-skill
+advanced-seo-writer install --target all
+```
+
+### Option 2: Windows (PowerShell)
 ```powershell
 # Auto-detect and install across all compatible installed agents
 powershell -ExecutionPolicy Bypass -File installers/install.ps1

@@ -2,6 +2,13 @@
 
 All notable changes to `advanced-seo-writer-skill` follow [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-25
+
+### Added
+- **GitHub Packages (npm) publication support:** Added root `package.json` scoped as `@rajbahadurmagar/advanced-seo-writer-skill` targeting `https://npm.pkg.github.com`.
+- **Cross-platform Node.js CLI installer (`bin/cli.js`):** Zero-dependency `advanced-seo-writer` CLI supporting `install`, `uninstall`, `path`, `--target`, `--project-dir`, and `--dry-run` across Windows, macOS, and Linux.
+- **Automated publishing workflow (`.github/workflows/publish-package.yml`):** Validates skill structure, runs unit tests, smoke-tests the CLI, and publishes to GitHub Packages on version tags (`v*`), published releases, or manual dispatch using `GITHUB_TOKEN` (`packages: write`).
+
 ## [1.1.0] - 2026-12-25
 
 ### Added

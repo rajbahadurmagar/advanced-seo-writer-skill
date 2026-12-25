@@ -40,5 +40,9 @@ desktop.ini
 .vscode/
 .idea/
 
+# Node / npm package artifacts
+node_modules/
+*.tgz
+
 # Installer backups
 .skill-backups/

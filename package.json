@@ -1,0 +1,48 @@
+{
+  "name": "@rajbahadurmagar/advanced-seo-writer-skill",
+  "version": "1.2.0",
+  "description": "Research-backed, human-first SEO Content Writer Agent Skill (SKILL.md, 24 references, 26 templates, 8 industry profiles, offline Python audit scripts).",
+  "license": "MIT",
+  "author": "advanced-seo-writer-skill contributors",
+  "homepage": "https://github.com/rajbahadurmagar/advanced-seo-writer-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajbahadurmagar/advanced-seo-writer-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rajbahadurmagar/advanced-seo-writer-skill/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "bin": {
+    "advanced-seo-writer": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skills/advanced-seo-writer/",
+    "!skills/advanced-seo-writer/**/__pycache__/**",
+    "!**/*.pyc",
+    "config/",
+    "installers/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "seo",
+    "content-writing",
+    "copywriting",
+    "geo",
+    "aeo",
+    "claude-code",
+    "codex",
+    "cursor",
+    "github-copilot",
+    "antigravity"
+  ]
+}

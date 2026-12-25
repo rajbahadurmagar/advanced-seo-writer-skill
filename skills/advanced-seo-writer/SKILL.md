@@ -13,7 +13,7 @@ description: >-
 license: MIT
 compatibility: "Agent Skills-compatible clients (Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Antigravity). Optional Python 3.8+ for offline audit/validation scripts."
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "advanced-seo-writer-skill contributors"
   spec: "https://agentskills.io/"
 ---
