@@ -8,7 +8,7 @@ A modular, research-backed, human-first **Agent Skill** for SEO content writing,
 - **Progressive Disclosure Architecture:** Concise `SKILL.md` routing to 24 deep reference modules, 26 reusable templates, 8 extensible industry profiles, brand voice/variant guides (`en-IN`, `en-GB`, `en-US`), checklists, and original before/after examples.
 - **Evidence-Based SEO:** Separates officially documented search requirements (e.g., Google Search Central May 2026 global deprecation of FAQ rich results, AI Overviews indexing prerequisites, scaled content abuse spam policy) from practitioner recommendations and experimental GEO/AEO hypotheses.
 - **Human-First, Non-Fabrication Guardrails:** Hard blocking gates reject factual errors, altered supplied metrics, fabricated sources/credentials/experience, unsupported medical guarantees, and unresolved placeholders.
-- **Offline Automation Scripts (Python 3.8+ stdlib only):** Zero network transmission; cross-platform across Windows, Linux, and macOS.
+- **Offline Automation Scripts (Python 3.8+ stdlib only):** Zero network transmission; cross-platform across Windows, Linux, and macOS (including structural AI-tell sentence-shape checks).
 - **Multi-Agent Installers:** Supports Antigravity, Claude Code, OpenAI Codex, Cursor, GitHub Copilot, and universal `.agents/skills/` installations with timestamped backups and automatic validation.
 
 ## Repository Layout
@@ -22,7 +22,7 @@ advanced-seo-writer-skill/
 │   └── scripts/           # 6 offline Python validation & audit scripts
 ├── research/              # Source inventory, knowledge base, analyses, coverage report
 ├── config/                # Default settings, writing rules, industry registry, rubric weights
-├── tests/                 # Fixtures, unittest suite, 55 eval cases, eval runner
+├── tests/                 # Fixtures, unittest suite, 58 eval cases, eval runner
 ├── installers/            # install/uninstall scripts for PowerShell & Bash
 └── .github/workflows/     # Automated validation & cross-OS test workflows
 ```
@@ -69,7 +69,7 @@ python skills/advanced-seo-writer/scripts/validate_skill.py --skill-dir skills/a
 python skills/advanced-seo-writer/scripts/metadata_check.py --title "..." --description "..." --slug "..."
 python skills/advanced-seo-writer/scripts/metadata_check.py --linkedin-pr "Industrial Heat Pumps Market Forecast to Reach USD 14.8 Billion by 2031"
 
-# Audit draft headings, clichés, repeated phrases, keywords, placeholders, and links
+# Audit draft headings, clichés, structural AI-tells, repeated phrases, keywords, placeholders, and links
 python skills/advanced-seo-writer/scripts/content_audit.py draft.md --keyword "target keyword"
 
 # Estimate readability and sentence-length variation

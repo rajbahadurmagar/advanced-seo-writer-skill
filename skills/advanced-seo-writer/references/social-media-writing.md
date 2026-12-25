@@ -15,12 +15,13 @@ Write sharp, save-worthy, credible social content tailored to platform behavior 
 - **Respect strict market research LinkedIn PR titles** (*Configured user preference*):
   `[Market Name] Forecast to Reach USD [Market Value] by [Forecast Year]` — no extra drivers or suffixes.
 
-## 3. Step-by-Step Workflow (Including Repurposing)
+## 3. Step-by-Step Workflow (Including Flagship Atomization & ORB Routing)
 1. Identify platform, format (LinkedIn post, IG caption, IG carousel, Reel script), audience, and single core takeaway.
-2. When repurposing a blog/guide, extract **one standalone angle per social asset** — do not paste a truncated blog intro.
-3. Draft hook → tension/context → concrete steps or before/after → takeaway → single CTA.
-4. Add visual/slide cues (for carousels/scripts) and focused relevant hashtags (3–5 LinkedIn; 5–10 niche IG).
-5. Fact-check every statistic, policy update, or screenshot claim — even for 45-second Reels!
+2. When repurposing a flagship blog/guide (**Create Once, Distribute Twice**), lift standalone subheads, verified data points, or diagnostic steps as **independent native angles** — never paste a truncated blog intro.
+3. Route attention intentionally from **Borrowed/Rented channels** (social posts, Reels, guest features) back toward **Owned assets** (relevant guide, checklist, newsletter, or service page) without forcing spammy links.
+4. Draft hook → tension/context → concrete steps or before/after → takeaway → single CTA.
+5. Add visual/slide cues (for carousels/scripts) and focused relevant hashtags (3–5 LinkedIn; 5–10 niche IG).
+6. Fact-check every statistic, policy update, or screenshot claim — even for 45-second Reels!
 
 Use templates in `../assets/templates/`: `linkedin-post.md`, `instagram-caption.md`, `instagram-carousel.md`, `video-script.md`.
 

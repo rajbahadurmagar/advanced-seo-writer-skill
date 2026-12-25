@@ -56,6 +56,22 @@ structural_guardrails:
   never_sacrifice_accuracy_for_tone: true
   never_optimize_for_ai_detection_evasion: true
 
+structural_ai_tells:
+  # Context-sensitive sentence-shape patterns checked deterministically in content_audit.py
+  warn_min_hits: 2
+  quality_deduction_min_hits: 3
+  patterns:
+    - id: contrast_reveal
+      description: "Formulaic 'it is not X, it is Y' / 'not just X, but Y' / 'not because X. because Y' reveals"
+    - id: negation_list
+      description: "Three or more consecutive comma-separated 'no X, no Y, no Z' negations"
+    - id: self_answered_question
+      description: "Theatrical label question ('The result?', 'The catch?', 'The best part?', 'The secret?')"
+    - id: colon_reveal
+      description: "Label-colon reveal ('The best part:', 'The secret:', 'The reality:', 'The takeaway:')"
+    - id: heading_em_dash
+      description: "Em dash inside short headings (prefer period, comma, or colon)"
+
 placeholder_patterns:
   - "\\[INSERT[^\\]]*\\]"
   - "\\[TBD\\]"

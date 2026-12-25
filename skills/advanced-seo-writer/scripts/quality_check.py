@@ -82,6 +82,8 @@ def evaluate_quality(
             read_det -= 1
         if len(audit["editorial_warning_patterns"]) >= 5:
             read_det -= 1
+        if len(audit.get("structural_ai_tells", [])) >= 3:
+            read_det -= 1
         if readability["flesch_reading_ease"] < 30:
             read_det -= 1
     read_det = max(0, read_det)

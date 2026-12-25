@@ -13,6 +13,27 @@ Write persuasive, honest, buyer-focused copy for service pages, landing pages, p
 - **Include all essential service page elements** (*Practitioner recommendation*, `IG-CAR-001`): Value prop, overview + benefits, client pain points, process/deliverables, industry use cases, real proof, pricing/engagement clarity (when appropriate), internal links/SEO basics, FAQs, and strong CTA.
 - **Sell through authenticity, not hollow hype** (*Practitioner recommendation*, `IG-VID-027`, `IG-VID-002`): Replace unverified superlatives (`"best"`, `"#1"`, `"guaranteed ROI"`) with specific capabilities, transparent scope, and real proof.
 
+## 2A. The 3-Question Line Gate & Rationing the Punch
+Run every key headline, hero line, and benefit statement through three fast checks:
+1. **Can the reader picture it?** Concrete objects, workflows, or scenes beat abstract nouns.
+2. **Is it falsifiable?** A claim that can be proved true or false beats empty decoration (`"best-in-class"`).
+3. **Swap test:** Could a direct competitor paste this exact line onto their site unchanged? If yes, sharpen it from real differentiators.
+
+**Ration the punch:** Keep most sentences plain, specific, and declarative. Reserve punchy contrast or rhythmic hooks for one or two moments on a page (typically the headline and one key transition). When every sentence tries to land like a tagline, readers stop trusting it.
+
+## 2B. Declined-Claim Unlock Protocol
+When a requested claim lacks supplied proof, do **not** invent evidence and do **not** silently erase the request:
+1. Name the unsupported claim clearly.
+2. Explain briefly why it falls short of verification.
+3. Supply the closest *supportable* alternative wording.
+4. State the exact evidence that would unlock the original claim (e.g., review export, signed SLA, certification PDF, dated case metric).
+
+Watch for four ways unsupported claims sneak back into copy:
+- **Dropping a fact's condition:** `"Up to 40% off annual plans"` shortened to `"Up to 40% off"` in a headline that readers see alone.
+- **Implication written as fact:** `"SOC 2 Type II"` expanded to `"bank-grade security"`, or `"hourly sync"` expanded to `"always up to date"`.
+- **Softened proxy of a declined claim:** Replacing an unverified customer count with `"trusted by many"` so readers infer the same unproven scale.
+- **Unsupplied people credentials:** Adding `"certified"`, `"licensed"`, or `"trained specialists"` without verification — describe the *process* instead of inventing credentials.
+
 ## 3. Step-by-Step Workflow
 1. Define the single buyer persona, core pain/objection, and single desired conversion action.
 2. Translate every feature into a concrete outcome using FAB (`Feature → What changes → Why buyer cares`).

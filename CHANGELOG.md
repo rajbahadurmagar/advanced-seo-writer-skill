@@ -2,6 +2,18 @@
 
 All notable changes to `advanced-seo-writer-skill` follow [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **Input-Mode Diagnosis (`A / B / C`) & Voice Preservation** in `SKILL.md`, `references/human-first-writing.md`, and `references/content-writing.md` (fresh build vs voice-preserving edit vs minimal point edit with leave-it-alone check).
+- **Structural AI-Tell Detection** in `references/human-first-writing.md`, `config/writing-rules.yaml`, `scripts/content_audit.py`, and `scripts/quality_check.py`: detects formulaic contrast reveals, 3+ negation lists, self-answered label questions, colon reveals, and em dashes in headings.
+- **3-Question Line Gate & Declined-Claim Unlock Protocol** in `references/copywriting.md` (concrete mental picture, falsifiability, competitor swap test; explicit unlock evidence + 4 sneak-back failure modes).
+- **Seven Sweeps Editing Loop** (Clarity, Voice & Tone, So What?, Prove It, Specificity, Emotional Resonance, Zero Risk) plus optional multi-perspective review in `references/quality-control.md`.
+- **Strategic Planning Upgrades** in `references/content-strategy.md` and `references/social-media-writing.md`: one-sentence Information-Gain Gate, weighted topic prioritization rubric (40/30/20/10), 60/30/10 calendar split, and Create Once / Distribute Twice ORB funnel routing.
+- Added `tests/fixtures/ai-tells-draft.md`, 2 new unit tests (`18/18` total), and 3 evaluation cases (`EVAL-056`–`EVAL-058`, `58` total).
+
+*Attribution note: These 6 editorial and strategic concepts were independently re-expressed in original prose after comparative review against MIT-licensed patterns in `coreyhaines31/marketingskills` (`copywriting`, `copy-editing`, and `content-strategy`).*
+
 ## [1.0.0] - 2026-12-24
 
 ### Added

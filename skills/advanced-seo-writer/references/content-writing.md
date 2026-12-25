@@ -13,12 +13,14 @@ Turn verified research, clear intent, and original outlines into engaging, scann
 - **Give AI drafting assistants explicit parameters** (*Practitioner recommendation*, `IG-VID-046`, `IG-VID-048`, `IG-VID-058`): Always supply audience, intent, structure, paragraph style, tone, regional English, keywords, proprietary context, and factual constraints — then edit and fact-check manually.
 
 ## 3. Step-by-Step Workflow
-1. Confirm template (`../assets/templates/`), industry profile (`../assets/industry-profiles/`), and English variant.
-2. Lock a non-repetitive outline where every H2 answers a distinct reader sub-question.
-3. Draft the opening last (or refine it after drafting) so it delivers the sharpest promise immediately.
-4. Write each section using: *Direct point → Concrete explanation → Example/evidence/edge case*.
-5. Transition smoothly by connecting the reader's next logical question — not mechanical `"Furthermore/Moreover"` crutches.
-6. Close briefly with a crisp takeaway and funnel-appropriate CTA (skip bloated `"In conclusion"` recaps).
+1. Diagnose input mode when working from existing text: **A** (blank/filler — draft fresh), **B** (real voice present — preserve vocabulary and argument), or **C** (point edit — touch only the requested span).
+2. Confirm template (`../assets/templates/`), industry profile (`../assets/industry-profiles/`), and English variant.
+3. Lock a non-repetitive outline where every H2 answers a distinct reader sub-question.
+4. Draft the opening last (or refine it after drafting) so it delivers the sharpest promise immediately.
+5. Write each section using: *Direct point → Concrete explanation → Example/evidence/edge case*.
+6. Transition smoothly by connecting the reader's next logical question — not mechanical `"Furthermore/Moreover"` crutches.
+7. Run the **Seven Sweeps** editing loop in [quality-control.md](./quality-control.md) for full drafts (skip full sweeps for targeted point edits).
+8. Close briefly with a crisp takeaway and funnel-appropriate CTA (skip bloated `"In conclusion"` recaps).
 
 ## 4. Original Example (Paragraph Structure)
 - **Bloated paragraph:** Dense 8-sentence block mixing definition, history, benefit, and three buzzwords.

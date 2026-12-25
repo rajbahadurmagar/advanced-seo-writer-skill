@@ -28,7 +28,21 @@ Even a draft scoring 95/100 **cannot** be approved if ANY of the following occur
 4. **Explicit instruction violations** (e.g., extra commentary on metadata-only prompts, appended drivers on strict market research LinkedIn PR titles, broken brand replacement rules).
 5. **Unresolved placeholders** (`[INSERT]`, `[TBD]`, `[TODO]`, `lorem ipsum`, `{{var}}`).
 
-## 4. Revision Loop
+## 4. The Seven Sweeps Editing Loop & Revision Rules
+For full drafts and major refreshes (Modes A and B — **skip** full sweeps on narrow Mode C point edits), run seven focused sequential passes:
+1. **Clarity:** Unambiguous sentences, clean pronoun references, one main idea per section.
+2. **Voice & Tone:** Consistent register and preserved author vocabulary across every heading and paragraph.
+3. **So What?:** Every feature or fact bridges to a concrete reader/buyer outcome.
+4. **Prove It:** Unsupported claims are backed with real proof, softened accurately, or flagged via the Declined-Claim Unlock Protocol.
+5. **Specificity:** Vague verbs/adjectives (`"improve"`, `"robust"`, `"seamless"`) are replaced with real mechanisms, steps, or verified figures.
+6. **Emotional Resonance:** Relatable friction or stakes are framed authentically without hype or fear-mongering.
+7. **Zero Risk:** Clear next steps, answered objections, and trust signals sit directly beside CTAs.
+
+*Optional high-stakes pass:* For launch pages, pricing pages, and major commercial assets, mentally review the draft from 3–4 lenses (skeptical buyer, conversion editor, SEO strategist, domain reviewer) before finalizing.
+
+*Draft-stage vs final-delivery gap markers:* During internal drafting, missing evidence may be noted as `[NEED: exact proof source]` for the owner to supply. **In final publication-ready output, unresolved `[NEED: ...]`, `[INSERT]`, or `[TBD]` markers remain blocked** — remove or present gaps cleanly in a separate hand-off note only when requested.
+
+### Scoring Revision Loop
 1. Run deterministic checks (`scripts/quality_check.py`) on saved drafts.
 2. Evaluate all remaining editorial dimensions honestly against the rubric.
 3. If any blocking gate fails OR total score < **90/100**, identify the weakest categories, apply targeted revisions, and re-check.

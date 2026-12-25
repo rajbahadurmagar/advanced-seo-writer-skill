@@ -63,8 +63,14 @@ def run_eval(ci_mode: bool = False) -> int:
                 ymyl_medical=bool(c.get("ymyl_medical", False)),
             )
             ok = (bool(res["ok"]) == bool(c["expect_ok"]))
+            tells_count = len(res["content_audit"].get("structural_ai_tells", []))
+            if "expect_min_structural_tells" in c:
+                ok = ok and (tells_count >= int(c["expect_min_structural_tells"]))
             status = "passed" if ok else "failed"
-            note = f"actual_ok={res['ok']}, expected_ok={c['expect_ok']}, blocking={res['blocking_failures']}"
+            note = (
+                f"actual_ok={res['ok']}, expected_ok={c['expect_ok']}, "
+                f"structural_tells={tells_count}, blocking={res['blocking_failures']}"
+            )
 
         elif mode == "deterministic_metadata_test":
             res = check_metadata(

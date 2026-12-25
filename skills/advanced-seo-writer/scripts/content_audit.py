@@ -51,6 +51,30 @@ PLACEHOLDER_PATTERNS = [
     re.compile(r"\{\{[^}]+\}\}"),
 ]
 
+STRUCTURAL_AI_TELL_PATTERNS = [
+    (
+        "contrast_reveal",
+        re.compile(
+            r"\b(?:it(?:'s| is)\s+not\s+[^.,!?\n]{1,60},\s*it(?:'s| is)\s+[^.,!?\n]{1,60}"
+            r"|not\s+just\s+[^.,!?\n]{1,50},\s*but\s+[^.,!?\n]{1,50}"
+            r"|not\s+because\s+[^.!?\n]{1,50}\.\s*because\s+[^.!?\n]{1,50})",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "negation_list",
+        re.compile(r"\bno\s+[^.,!?\n]{1,28},\s*no\s+[^.,!?\n]{1,28},\s*(?:and\s+)?no\s+[^.,!?\n]{1,28}", re.IGNORECASE),
+    ),
+    (
+        "self_answered_question",
+        re.compile(r"\bthe\s+(?:result|catch|best\s+part|secret|reality|twist|payoff)\s*\?", re.IGNORECASE),
+    ),
+    (
+        "colon_reveal",
+        re.compile(r"\bthe\s+(?:result|catch|best\s+part|secret|reality|takeaway|bottom\s+line)\s*:", re.IGNORECASE),
+    ),
+]
+
 
 def audit_content(
     text: str,
@@ -108,6 +132,15 @@ def audit_content(
         cnt = len(re.findall(re.escape(phrase), prose_lower))
         if cnt:
             warning_hits.append({"phrase": phrase, "count": cnt})
+
+    # Structural AI-tell sentence shapes
+    structural_ai_tells: List[Dict[str, str]] = []
+    for pat_id, regex in STRUCTURAL_AI_TELL_PATTERNS:
+        for m in regex.finditer(text_no_code):
+            structural_ai_tells.append({"pattern": pat_id, "match": m.group(0).strip()})
+    for h in headings:
+        if "—" in str(h["text"]):
+            structural_ai_tells.append({"pattern": "heading_em_dash", "match": str(h["text"])})
 
     # Em dash frequency
     em_dashes = text_no_code.count("—")
@@ -170,6 +203,10 @@ def audit_content(
         warnings.append(
             f"{len(warning_hits)} generic editorial warning pattern(s) detected; review whether each is contextually warranted."
         )
+    if len(structural_ai_tells) >= 2:
+        warnings.append(
+            f"{len(structural_ai_tells)} structural AI-tell pattern(s) detected; rewrite from concrete facts."
+        )
 
     return {
         "ok": len(placeholders) == 0 and len(broken_local_links) == 0,
@@ -180,6 +217,7 @@ def audit_content(
         "duplicate_headings": duplicate_headings,
         "repeated_phrases": repeated_phrases,
         "editorial_warning_patterns": warning_hits,
+        "structural_ai_tells": structural_ai_tells,
         "em_dash_count": em_dashes,
         "placeholders_found": placeholders,
         "keyword_report": keyword_report,
@@ -221,6 +259,8 @@ def main() -> int:
             print(f"  HEADING: {hi}")
         for wp in res["editorial_warning_patterns"]:
             print(f"  STYLE:   '{wp['phrase']}' x{wp['count']}")
+        for st in res["structural_ai_tells"]:
+            print(f"  TELL:    [{st['pattern']}] {st['match']}")
         for w in res["warnings"]:
             print(f"  WARN:    {w}")
     return 0 if res["ok"] else 1

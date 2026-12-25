@@ -1,6 +1,6 @@
 # Project Progress: `advanced-seo-writer-skill`
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25 (v1.1.0)
 
 ## Environment Findings (Phase 1)
 - OS: Microsoft Windows NT 10.0.26300.0 (Windows PowerShell 5.1)

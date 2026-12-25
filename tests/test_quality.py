@@ -54,6 +54,24 @@ class TestQualityAndAudit(unittest.TestCase):
         self.assertGreater(r["flesch_reading_ease"], 25)
         self.assertGreater(r["sentence_length_stddev"], 0)
 
+    def test_structural_ai_tells_detected(self):
+        ai_text = (FIXTURES / "ai-tells-draft.md").read_text(encoding="utf-8")
+        audit = audit_content(ai_text)
+        found = {item["pattern"] for item in audit["structural_ai_tells"]}
+        self.assertIn("contrast_reveal", found)
+        self.assertIn("negation_list", found)
+        self.assertIn("self_answered_question", found)
+        self.assertIn("colon_reveal", found)
+        self.assertIn("heading_em_dash", found)
+
+        q = evaluate_quality(ai_text)
+        self.assertLessEqual(q["deterministic_scores"]["breakdown"]["readability_mechanical"]["earned"], 4)
+
+    def test_valid_blog_has_no_structural_ai_tells(self):
+        text = (FIXTURES / "valid-seo-blog.md").read_text(encoding="utf-8")
+        audit = audit_content(text)
+        self.assertEqual(audit["structural_ai_tells"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

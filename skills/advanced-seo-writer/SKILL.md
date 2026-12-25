@@ -13,7 +13,7 @@ description: >-
 license: MIT
 compatibility: "Agent Skills-compatible clients (Claude Code, OpenAI Codex, Cursor, GitHub Copilot, Antigravity). Optional Python 3.8+ for offline audit/validation scripts."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "advanced-seo-writer-skill contributors"
   spec: "https://agentskills.io/"
 ---
@@ -49,14 +49,14 @@ Produce natural, factually accurate, intent-matched, search-optimized, and conve
 
 ## 2. Default 10-Stage Content Writing Workflow
 
-1. **Understand the assignment:** Identify content type, audience, target country, English variant (`en-IN`/`en-GB`/`en-US`), industry, brand voice, business goal, search intent, primary/secondary keywords, length cues, and conversion goal. Infer sensible defaults; ask only when essential facts are missing.
+1. **Understand the assignment:** Identify content type, audience, target country, English variant (`en-IN`/`en-GB`/`en-US`), industry, brand voice, business goal, search intent, primary/secondary keywords, length cues, and conversion goal. For rewrites/edits, diagnose the input mode first — **A** (blank brief or generic filler: build fresh from facts), **B** (real voice present: preserve vocabulary, emphasis, and argument), or **C** (point edit: change only the requested line/section). Infer sensible defaults; ask only when essential facts are missing.
 2. **Research:** Gather facts, authoritative sources, real audience questions, intent patterns, and competitor gaps. Analyze live SERPs when live search is available; disclose clearly when live search is unavailable instead of inventing findings.
-3. **Content strategy:** Define the unique angle (information gain), hierarchy, value proposition, keyword/entity map, heading structure, internal links, and CTA.
+3. **Content strategy:** Define the unique angle, hierarchy, value proposition, keyword/entity map, heading structure, internal links, and CTA. For searchable articles, pass the **one-sentence Information-Gain Gate** (state in one sentence what this piece adds beyond existing top results).
 4. **Outline:** Build a logical, non-repetitive outline matching intent. Cut redundant "What is X?" sections when readers already understand the topic. Add FAQs only when genuinely useful.
 5. **First draft:** Write original, clear, reader-first prose prioritizing usefulness over arbitrary word counts or keyword density.
 6. **SEO optimization:** Review title, H1, H2/H3, meta description, slug, natural keyword/entity placement, internal/external links, image alt text recommendations, structured data opportunities, and intent satisfaction.
-7. **Editorial improvement:** Cut filler, repeated points, hollow clichés, awkward transitions, excessive adjectives, forced rhetorical questions, unnecessary em dashes, and unsupported claims.
-8. **Fact-checking:** Verify numbers, dates, quotes, technical specs, medical/financial facts, and citations. Never invent sources, case studies, testimonials, credentials, search volumes, KD scores, or first-hand experience.
+7. **Editorial improvement:** Apply the **Seven Sweeps** editing loop (Clarity, Voice, So What?, Prove It, Specificity, Emotional Resonance, Zero Risk — see [quality-control.md](./references/quality-control.md)) and audit both cliché phrases and **structural AI-tells** (contrast reveals, negation lists, self-answered label questions, colon reveals, heading em dashes — see [human-first-writing.md](./references/human-first-writing.md)). Cut filler, repeated points, awkward transitions, excessive adjectives, and unsupported claims.
+8. **Fact-checking:** Verify numbers, dates, quotes, technical specs, medical/financial facts, and citations. Apply the **Declined-Claim Unlock Protocol** when a requested claim lacks proof: state the closest supportable alternative plus the exact evidence that unlocks the original. Never invent sources, case studies, testimonials, credentials, search volumes, KD scores, or first-hand experience.
 9. **Quality evaluation:** Score internally against the 100-point rubric below (run `scripts/quality_check.py` when helpful on file drafts). Revise any draft scoring below **90/100** or failing a blocking gate.
 10. **Final delivery:** Deliver clean, publication-ready output in the exact format requested. Suppress unrequested SEO reports or process notes.
 

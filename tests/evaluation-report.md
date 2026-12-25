@@ -1,9 +1,9 @@
 # Evaluation Report (`advanced-seo-writer`)
 
-- Total evaluation cases: **55**
-- Deterministic passed: **10**
+- Total evaluation cases: **58**
+- Deterministic passed: **11**
 - Deterministic failed: **0**
-- Not executed (live LLM required — reported honestly): **45**
+- Not executed (live LLM required — reported honestly): **47**
 
 > Note: Live LLM baseline-vs-skill generation tests are not fabricated in offline runs. Run them in an agent harness against `tests/evaluation-cases.json` to score subjective editorial dimensions.
 
@@ -18,7 +18,7 @@
 | `EVAL-007` | `healthcare_writing` | `deterministic_gate_and_rubric` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-008` | `healthcare_writing` | `deterministic_gate_and_rubric` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-009` | `healthcare_writing` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
-| `EVAL-010` | `healthcare_writing` | `deterministic_fixture_test` | **passed** | actual_ok=False, expected_ok=False, blocking=['Unsupported medical guarantee language detected in YMYL healthcare content.'] |
+| `EVAL-010` | `healthcare_writing` | `deterministic_fixture_test` | **passed** | actual_ok=False, expected_ok=False, structural_tells=0, blocking=['Unsupported medical guarantee language detected in YMYL healthcare content.'] |
 | `EVAL-011` | `market_research` | `deterministic_metadata_test` | **passed** | actual_ok=True, expected_ok=True, blocking=[] |
 | `EVAL-012` | `market_research` | `deterministic_metadata_test` | **passed** | actual_ok=False, expected_ok=False, blocking=["Market research LinkedIn PR title must strictly match: '[Market Name] Forecast to Reach USD [Market Value] by [Forecast Year]' with no extra drivers or suffixes."] |
 | `EVAL-013` | `market_research` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
@@ -32,7 +32,7 @@
 | `EVAL-021` | `content_rewriting` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-022` | `content_rewriting` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-023` | `content_rewriting` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
-| `EVAL-024` | `content_auditing` | `deterministic_fixture_test` | **passed** | actual_ok=False, expected_ok=False, blocking=["Unresolved placeholder(s): ['[INSERT PHONE NUMBER]', '[TBD]']"] |
+| `EVAL-024` | `content_auditing` | `deterministic_fixture_test` | **passed** | actual_ok=False, expected_ok=False, structural_tells=0, blocking=["Unresolved placeholder(s): ['[INSERT PHONE NUMBER]', '[TBD]']"] |
 | `EVAL-025` | `content_auditing` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-026` | `content_auditing` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
 | `EVAL-027` | `metadata_generation` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
@@ -64,3 +64,6 @@
 | `EVAL-053` | `activation_negative` | `activation_keyword_check` | **passed** | predicted_activate=False, expected=False |
 | `EVAL-054` | `activation_negative` | `activation_keyword_check` | **passed** | predicted_activate=False, expected=False |
 | `EVAL-055` | `activation_negative` | `activation_keyword_check` | **passed** | predicted_activate=False, expected=False |
+| `EVAL-056` | `structural_ai_tells` | `deterministic_fixture_test` | **passed** | actual_ok=True, expected_ok=True, structural_tells=6, blocking=[] |
+| `EVAL-057` | `voice_preservation` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
+| `EVAL-058` | `declined_claim_unlock` | `rubric_manual_plus_structural` | **not_executed** | Requires live LLM generation (baseline vs skill) — not fabricated. |
